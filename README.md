@@ -56,6 +56,30 @@ I like to use the following for serving my models:
   - i prefer this over the main OpenAI API because more models, and more control over the model i'm paying for.
   - Bonus: you can top up you balance with crypto/stablecoins by generating an invoice. check the docs for more.
 
+## Demos
+
+This project includes demo scripts to showcase OpenAI Agents SDK features:
+
+- `demos/demo_tools.py`: Demonstrates agent tool usage with a simple weather tool.
+
+Run demos with:
+
+```bash
+make demo-tools
+```
+
+## Demos
+
+This project includes demo scripts to showcase OpenAI Agents SDK features:
+
+- `demos/demo_tools.py`: Demonstrates agent tool usage with a simple weather tool.
+
+Run demos with:
+
+```bash
+make demo-tools
+```
+
 ## Notes
 
 See [Makefile](./Makefile) for regularly used commands I've set aside for ease. You can also see more info by running the following command:

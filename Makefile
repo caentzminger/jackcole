@@ -20,6 +20,7 @@ help:
 	  "typecheck" "Run type checks (ty)." \
 	  "check" "Run lint and typecheck together." \
 	  "run" "Execute main.py with optional env file." \
+	  "demo-tools" "Run the tools demo script." \
 	  "try" "Alias for run (kept for backwards compatibility)."
 
 install-uv:
@@ -50,6 +51,9 @@ run:
 	$(UV_RUN) python main.py
 
 try: run
+
+demo-tools:
+	$(UV_RUN) python demos/demo_tools.py
 
 clean:
 	$(UV) clean --all
