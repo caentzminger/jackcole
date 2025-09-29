@@ -1,0 +1,18 @@
+[project]
+name = "jackcole"
+version = "0.1.0"
+description = "This repo is to serve as a collaborative workspace to share some demo code."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "openai-agents[litellm,viz]>=0.3.2",
+    "python-dotenv>=1.1.1",
+    "rich>=14.1.0",
+    "typer>=0.19.2",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.13.2",
+    "ty>=0.0.1a21",
+]
